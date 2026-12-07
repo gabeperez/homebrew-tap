@@ -1,6 +1,6 @@
 cask "quantum-guard" do
-  version "0.3.4"
-  sha256 "9a52d35f933ee026e542dbf59ec3be1b0e783b4b9134ef28cc8493ef1765e376"
+  version "0.3.5"
+  sha256 "725b4dec2cb294e692e1266139a5dfb8467a9c42b609646f924d9f5f743e640d"
 
   url "https://github.com/gabeperez/quantum-guard/releases/download/v#{version}/Quantum-Guard-#{version}.dmg"
   name "Quantum Guard"
